@@ -193,6 +193,8 @@ function ERTabling({ tables, selectedDb, curDBType }: ERTablingProps) {
     //       },
     //     );
     const location: string = await ipcRenderer.invoke('get-path', 'temp');
+
+    // lets put this in the backend
     const filePath = location.concat('/UserTableLayouts.json');
 
     fs.readFile(filePath, 'utf-8', (err, data) => {
